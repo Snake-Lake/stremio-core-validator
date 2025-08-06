@@ -1,7 +1,5 @@
 # Stremio Core Validator
 
-![Build](https://github.com/stremio/stremio-core-validator/workflows/Build/badge.svg)
-
 Stremio JSON Schema Validator for Node.js using stremio-core types
 
 Additional properties that are not part of the schema got removed. Validation functions throws error if the argument does not match the schema.
@@ -32,7 +30,7 @@ npm run build
 meta refers to javascript object with valid MetaItemPreview schema
 
 ```javascript
-const validator = require('@stremio/stremio-core-validator');
+const validator = require('@Snake-Lake/stremio-core-validator');
 const meta = validator.meta_item_preview({
     id: 'id',
     type: 'type',
@@ -45,7 +43,7 @@ const meta = validator.meta_item_preview({
 error refers to Error object with message describing which field is invalid
 
 ```javascript
-const validator = require('@stremio/stremio-core-validator');
+const validator = require('@Snake-Lake/stremio-core-validator');
 try {
     const meta = validator.meta_item_preview({
         id: 'id',
